@@ -1,0 +1,11 @@
+{
+  "functions": {
+    "targets": [
+      "BudgetCalculator"
+    ],
+    "ignore": [
+      ".output"
+    ],
+    "source": "functions"
+  }
+}
